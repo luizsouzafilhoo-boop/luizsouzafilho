@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  background: #f9f4f9;
+}
+
+h1 {
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #1bbdcc;
+}
+
+th {
+  background-color: #00d796;
+  color: white;
+  text-align: left;
+}
+
+#loading {
+  text-align: center;
+  font-size: 1.2em;
+  color: #333;
+}
+
+#error {
+  color: red;
+  text-align: center;
+  margin-top: 20px;
+}
